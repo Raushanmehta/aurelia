@@ -1,0 +1,38 @@
+[
+  {
+    "id": "faq-1",
+    "category": "Booking & Pricing",
+    "question": "How is the booking price calculated?",
+    "answer": "We offer transparent pricing based on your selected booking type: Distance-Based (Per KM with a 250 KM/day minimum), Day-Based (Per Day flat rate), Local Package (8 Hours / 80 KM), or Wedding Package. Per KM and Per Day charges are never added together—only the chosen method applies, plus applicable driver allowance."
+  },
+  {
+    "id": "faq-2",
+    "category": "Booking & Pricing",
+    "question": "How does the 10% advance booking work?",
+    "answer": "To confirm your reservation and lock in your preferred vehicle, only a 10% advance payment is required. The remaining 90% balance is payable upon trip completion or as agreed with our concierge team."
+  },
+  {
+    "id": "faq-3",
+    "category": "Fleet & Chauffeurs",
+    "question": "Are all vehicles chauffeur-driven?",
+    "answer": "Yes. All our luxury sedans, SUVs, and VIP vehicles are strictly chauffeur-driven by vetted, uniformed, and experienced professionals to ensure your safety and comfort."
+  },
+  {
+    "id": "faq-4",
+    "category": "Booking & Pricing",
+    "question": "What is included in the driver allowance?",
+    "answer": "Driver allowance covers the chauffeur's meals and accommodation during outstation or multi-day journeys. For local 8-hour packages, driver allowance is already included."
+  },
+  {
+    "id": "faq-5",
+    "category": "Cancellations",
+    "question": "What is your cancellation and refund policy?",
+    "answer": "Cancellations made at least 48 hours before pickup are eligible for a full refund of the 10% advance. Cancellations within 24–48 hours incur a 50% deduction of the advance, and cancellations under 24 hours are non-refundable."
+  },
+  {
+    "id": "faq-6",
+    "category": "Weddings & Events",
+    "question": "Do you provide floral decoration for wedding cars?",
+    "answer": "Yes, we offer bespoke floral and ribbon decoration packages for Mercedes-Benz, BMW, and Audi wedding cars. You can request this in the Special Instructions field of the booking form."
+  }
+]

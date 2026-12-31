@@ -1,0 +1,314 @@
+[
+  {
+    "id": "car-1",
+    "slug": "mercedes-e-class",
+    "name": "Mercedes-Benz E-Class",
+    "brand": "Mercedes-Benz",
+    "model": "E 220d Avantgarde",
+    "category": "Luxury Sedan",
+    "images": [
+      "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1617531653332-bd46c24f2068?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "seatingCapacity": 4,
+    "ac": true,
+    "transmission": "Automatic",
+    "fuelType": "Diesel",
+    "perKmPrice": 45,
+    "perDayPrice": 9500,
+    "driverAllowance": 800,
+    "minKmPerDay": 250,
+    "localPackage8Hr80Km": 7500,
+    "weddingPackagePrice": 18000,
+    "featured": true,
+    "description": "The Mercedes-Benz E-Class is the benchmark for executive luxury sedans. Featuring whisper-quiet cabin insulation, plush leather seating, ambient lighting, and effortless chauffeur-driven comfort.",
+    "features": [
+      "Panoramic Sunroof",
+      "Burmester Surround Sound",
+      "3-Zone Climate Control",
+      "Rear Executive Lounge Seating",
+      "64-Color Ambient Lighting",
+      "Complimentary Bottled Water & Wi-Fi"
+    ],
+    "bookingConditions": [
+      "Minimum 250 KM/day applicable for outstation distance-based bookings.",
+      "10% advance payment required to confirm reservation.",
+      "Toll, state tax, and parking charges are billed at actuals.",
+      "Night driving allowance applies between 11:00 PM and 5:00 AM."
+    ],
+    "specs": {
+      "engine": "2.0L Turbo Diesel",
+      "luggage": "3 Large Suitcases",
+      "mileage": "16 km/l",
+      "color": "Obsidian Black"
+    }
+  },
+  {
+    "id": "car-2",
+    "slug": "fortuner",
+    "name": "Toyota Fortuner Legender",
+    "brand": "Toyota",
+    "model": "Fortuner 4x4 AT",
+    "category": "Premium SUV",
+    "images": [
+      "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1542362567-b07e54358753?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "seatingCapacity": 7,
+    "ac": true,
+    "transmission": "Automatic",
+    "fuelType": "Diesel",
+    "perKmPrice": 32,
+    "perDayPrice": 6800,
+    "driverAllowance": 600,
+    "minKmPerDay": 250,
+    "localPackage8Hr80Km": 5500,
+    "weddingPackagePrice": 12500,
+    "featured": true,
+    "description": "Commanding road presence paired with rugged reliability. The Toyota Fortuner Legender is ideal for VIP convoys, hill-station retreats, and executive family travel.",
+    "features": [
+      "Dual-Zone Automatic Climate Control",
+      "Ventilated Leather Seats",
+      "JBL Premium Audio",
+      "4x4 Terrain Management",
+      "Power Tailgate",
+      "USB-C Fast Charging Ports"
+    ],
+    "bookingConditions": [
+      "Minimum 250 KM/day applicable for outstation distance-based bookings.",
+      "10% advance payment required to confirm reservation.",
+      "Toll, state tax, and parking charges are billed at actuals."
+    ],
+    "specs": {
+      "engine": "2.8L Turbo Diesel",
+      "luggage": "4 Large Suitcases",
+      "mileage": "12 km/l",
+      "color": "Pearl White"
+    }
+  },
+  {
+    "id": "car-3",
+    "slug": "innova-crysta",
+    "name": "Toyota Innova Crysta",
+    "brand": "Toyota",
+    "model": "Innova Crysta ZX",
+    "category": "SUV",
+    "images": [
+      "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "seatingCapacity": 7,
+    "ac": true,
+    "transmission": "Automatic",
+    "fuelType": "Diesel",
+    "perKmPrice": 22,
+    "perDayPrice": 4500,
+    "driverAllowance": 500,
+    "minKmPerDay": 250,
+    "localPackage8Hr80Km": 3800,
+    "weddingPackagePrice": 8500,
+    "featured": true,
+    "description": "India's most trusted luxury MPV for corporate delegations, airport transfers, and long-distance family journeys with captain seats and superior suspension.",
+    "features": [
+      "Plush Captain Seats",
+      "Rear AC Vents with Digital Control",
+      "Ambient Cabin Lighting",
+      "7 Airbags & ABS",
+      "Foldable Seatback Tables",
+      "Ample Boot Space"
+    ],
+    "bookingConditions": [
+      "Minimum 250 KM/day applicable for outstation distance-based bookings.",
+      "10% advance payment required to confirm reservation.",
+      "Driver allowance ₹500/day for outstation trips."
+    ],
+    "specs": {
+      "engine": "2.4L Diesel",
+      "luggage": "4 Suitcases",
+      "mileage": "14 km/l",
+      "color": "Silver Metallic"
+    }
+  },
+  {
+    "id": "car-4",
+    "slug": "bmw-7-series",
+    "name": "BMW 7 Series",
+    "brand": "BMW",
+    "model": "730Ld M Sport",
+    "category": "VIP Cars",
+    "images": [
+      "https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1556189250-72ba954cfc2b?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1617531653332-bd46c24f2068?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "seatingCapacity": 4,
+    "ac": true,
+    "transmission": "Automatic",
+    "fuelType": "Diesel",
+    "perKmPrice": 75,
+    "perDayPrice": 16500,
+    "driverAllowance": 1200,
+    "minKmPerDay": 250,
+    "localPackage8Hr80Km": 14000,
+    "weddingPackagePrice": 32000,
+    "featured": true,
+    "description": "Flagship VIP limousine crafted for heads of state, C-suite executives, and red-carpet arrivals. Experience massage seating, Bowers & Wilkins audio, and unmatched prestige.",
+    "features": [
+      "Executive Lounge Rear Seats with Massage",
+      "Sky Lounge Panoramic Glass Roof",
+      "Bowers & Wilkins Diamond Audio",
+      "Rear Touch Command Tablet",
+      "Soft-Close Doors",
+      "Uniformed VIP Chauffeur"
+    ],
+    "bookingConditions": [
+      "Minimum 250 KM/day applicable for outstation distance-based bookings.",
+      "10% advance payment required to confirm reservation.",
+      "Chauffeur uniformed in formal black suit."
+    ],
+    "specs": {
+      "engine": "3.0L Inline-6 Diesel",
+      "luggage": "3 Large Suitcases",
+      "mileage": "13 km/l",
+      "color": "Sapphire Black"
+    }
+  },
+  {
+    "id": "car-5",
+    "slug": "audi-a6",
+    "name": "Audi A6 Matrix",
+    "brand": "Audi",
+    "model": "A6 45 TFSI Technology",
+    "category": "Wedding Cars",
+    "images": [
+      "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1614200187524-dc4b892acf16?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1542362567-b07e54358753?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "seatingCapacity": 4,
+    "ac": true,
+    "transmission": "Automatic",
+    "fuelType": "Petrol",
+    "perKmPrice": 42,
+    "perDayPrice": 9000,
+    "driverAllowance": 800,
+    "minKmPerDay": 250,
+    "localPackage8Hr80Km": 7000,
+    "weddingPackagePrice": 16500,
+    "featured": false,
+    "description": "Sleek, photogenic, and effortlessly refined—the Audi A6 Matrix is a top choice for luxury weddings, bridal entries, and milestone celebrations.",
+    "features": [
+      "Matrix LED Headlights",
+      "4-Zone Climate Control",
+      "Bang & Olufsen 3D Sound",
+      "Floral Decor Ready",
+      "Valcona Leather Interior",
+      "Sunroof"
+    ],
+    "bookingConditions": [
+      "Wedding package includes 8 hours / 80 KM within city limits.",
+      "Floral decoration can be arranged on request.",
+      "10% advance payment required to lock your date."
+    ],
+    "specs": {
+      "engine": "2.0L TFSI Petrol",
+      "luggage": "3 Suitcases",
+      "mileage": "14 km/l",
+      "color": "Glacier White"
+    }
+  },
+  {
+    "id": "car-6",
+    "slug": "honda-city",
+    "name": "Honda City ZX",
+    "brand": "Honda",
+    "model": "City i-VTEC ZX",
+    "category": "Sedan",
+    "images": [
+      "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "seatingCapacity": 4,
+    "ac": true,
+    "transmission": "Automatic",
+    "fuelType": "Petrol",
+    "perKmPrice": 16,
+    "perDayPrice": 3200,
+    "driverAllowance": 400,
+    "minKmPerDay": 250,
+    "localPackage8Hr80Km": 2800,
+    "weddingPackagePrice": 6000,
+    "featured": false,
+    "description": "A refined executive sedan offering generous legroom, smooth CVT comfort, and economical pricing for daily business commutes and airport transfers.",
+    "features": [
+      "Electric Sunroof",
+      "Rear AC Vents",
+      "Leather Upholstery",
+      "LaneWatch Camera",
+      "8-inch Touchscreen Infotainment"
+    ],
+    "bookingConditions": [
+      "Minimum 250 KM/day applicable for outstation distance-based bookings.",
+      "10% advance payment required to confirm reservation."
+    ],
+    "specs": {
+      "engine": "1.5L i-VTEC",
+      "luggage": "2 Large Suitcases",
+      "mileage": "18 km/l",
+      "color": "Platinum White"
+    }
+  },
+  {
+    "id": "car-7",
+    "slug": "maruti-dzire",
+    "name": "Swift Dzire VXI",
+    "brand": "Maruti Suzuki",
+    "model": "Dzire Automatic",
+    "category": "Economy",
+    "images": [
+      "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "seatingCapacity": 4,
+    "ac": true,
+    "transmission": "Manual",
+    "fuelType": "Petrol",
+    "perKmPrice": 13,
+    "perDayPrice": 2400,
+    "driverAllowance": 350,
+    "minKmPerDay": 250,
+    "localPackage8Hr80Km": 2100,
+    "weddingPackagePrice": 4500,
+    "featured": false,
+    "description": "Clean, punctual, and budget-friendly chauffeur-driven sedan for quick city errands, railway/airport pickups, and solo business travelers.",
+    "features": [
+      "Dual Airbags & ABS",
+      "Chilled AC",
+      "Bluetooth Audio",
+      "GPS Tracked",
+      "Sanitized Cabin"
+    ],
+    "bookingConditions": [
+      "Minimum 250 KM/day applicable for outstation distance-based bookings.",
+      "10% advance payment required to confirm reservation."
+    ],
+    "specs": {
+      "engine": "1.2L K-Series",
+      "luggage": "2 Medium Suitcases",
+      "mileage": "22 km/l",
+      "color": "Arctic White"
+    }
+  }
+]

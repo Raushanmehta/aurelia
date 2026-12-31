@@ -1,0 +1,49 @@
+{
+  "lastUpdated": "December 2026",
+  "terms": [
+    {
+      "heading": "1. Reservation & 10% Advance Policy",
+      "body": "All bookings are confirmed upon receipt of a 10% advance payment of the estimated total fare. The remaining 90% balance is payable upon completion of the journey or as specified in your booking confirmation."
+    },
+    {
+      "heading": "2. Pricing & Billing Structure",
+      "body": "Fares are calculated strictly according to the selected booking method (Distance-Based Per KM, Day-Based Per Day, Local Package, or Wedding Package). Minimum 250 KM/day applies to outstation distance-based bookings. Toll taxes, state border taxes, and parking fees are billed at actuals."
+    },
+    {
+      "heading": "3. Chauffeur & Vehicle Usage",
+      "body": "All vehicles are strictly chauffeur-driven. Smoking, consumption of alcohol, or carrying illegal substances inside the vehicle is prohibited. Any damage to the vehicle interior caused by passengers will be charged at actual repair cost."
+    },
+    {
+      "heading": "4. Delays & Force Majeure",
+      "body": "While we strive for 100% on-time dispatch, we are not liable for delays caused by traffic congestion, weather conditions, or unforeseen road closures."
+    }
+  ],
+  "privacy": [
+    {
+      "heading": "1. Information We Collect",
+      "body": "When you submit a booking or contact inquiry, we collect your name, phone number, WhatsApp number, email address, and journey details solely to coordinate your chauffeur service."
+    },
+    {
+      "heading": "2. How We Use Your Data",
+      "body": "Your booking details are transmitted directly to our concierge via WhatsApp and, when enabled, logged securely in our internal booking sheet for dispatch and billing purposes. We never sell or rent your personal information to third parties."
+    },
+    {
+      "heading": "3. Data Security & Retention",
+      "body": "We retain booking records only as long as necessary to fulfill your service and comply with applicable tax and accounting regulations."
+    }
+  ],
+  "cancellation": [
+    {
+      "heading": "1. Free Cancellation Window",
+      "body": "Cancellations requested at least 48 hours prior to the scheduled pickup time are eligible for a 100% refund of the 10% advance amount."
+    },
+    {
+      "heading": "2. Late Cancellation",
+      "body": "Cancellations made between 24 and 48 hours before pickup are eligible for a 50% refund of the advance amount. Cancellations made less than 24 hours before pickup or no-shows are non-refundable."
+    },
+    {
+      "heading": "3. Refund Processing",
+      "body": "Approved refunds are processed within 5–7 business days to the original payment method."
+    }
+  ]
+}

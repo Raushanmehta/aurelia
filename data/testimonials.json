@@ -1,0 +1,38 @@
+[
+  {
+    "id": "test-1",
+    "name": "Vikramaditya Singhania",
+    "role": "Managing Director",
+    "city": "New Delhi",
+    "rating": 5,
+    "carRented": "Mercedes-Benz E-Class",
+    "comment": "Impeccable punctuality and a spotless E-Class. Our visiting board members were thoroughly impressed by the chauffeur's professionalism."
+  },
+  {
+    "id": "test-2",
+    "name": "Ananya & Rohan Kapoor",
+    "role": "Wedding Clients",
+    "city": "Jaipur",
+    "rating": 5,
+    "carRented": "Audi A6 Matrix",
+    "comment": "The floral-decorated Audi A6 made our wedding entry unforgettable. The WhatsApp booking and transparent 10% advance made everything effortless."
+  },
+  {
+    "id": "test-3",
+    "name": "Dr. Meera Krishnan",
+    "role": "Senior Consultant",
+    "city": "Mumbai",
+    "rating": 5,
+    "carRented": "Toyota Innova Crysta",
+    "comment": "Booked an Innova Crysta for a 4-day family trip. The pricing calculator matched the final bill to the rupee—no hidden surprises."
+  },
+  {
+    "id": "test-4",
+    "name": "Dr. Meera Krishnan",
+    "role": "Senior Consultant",
+    "city": "Mumbai",
+    "rating": 5,
+    "carRented": "Toyota Innova Crysta",
+    "comment": "Booked an Innova Crysta for a 4-day family trip. The pricing calculator matched the final bill to the rupee—no hidden surprises."
+  }
+]

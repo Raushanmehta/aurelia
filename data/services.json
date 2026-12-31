@@ -1,0 +1,54 @@
+[
+  {
+    "id": "svc-1",
+    "title": "Corporate & Executive Travel",
+    "subtitle": "Boardroom-Ready Punctuality",
+    "description": "Dedicated chauffeur-driven luxury sedans and SUVs for C-suite executives, corporate roadshows, and diplomatic delegations with priority dispatch.",
+    "image": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1000&q=80",
+    "highlights": [
+      "Uniformed English-speaking chauffeurs",
+      "Flight-tracked airport meet & greet",
+      "Monthly corporate billing options"
+    ],
+    "iconName": "Briefcase"
+  },
+  {
+    "id": "svc-2",
+    "title": "Royal Wedding & Event Fleets",
+    "subtitle": "Grand Entrances, Timeless Memories",
+    "description": "Curated fleet of Mercedes-Benz, BMW, and Audi vehicles for bridal entries, baraat convoys, and VIP guest hospitality.",
+    "image": "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=1000&q=80",
+    "highlights": [
+      "Custom floral & ribbon decoration",
+      "Coordinated multi-car convoys",
+      "Dedicated event transport manager"
+    ],
+    "iconName": "Sparkles"
+  },
+  {
+    "id": "svc-3",
+    "title": "Airport & VIP Transfers",
+    "subtitle": "Seamless Tarmac-to-Hotel",
+    "description": "Zero-wait airport pickups and drops with real-time flight monitoring, luggage assistance, and complimentary 45-minute waiting time.",
+    "image": "https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1000&q=80",
+    "highlights": [
+      "Name-placard terminal greeting",
+      "24/7 dispatch & live tracking",
+      "Complimentary Wi-Fi & refreshments"
+    ],
+    "iconName": "Plane"
+  },
+  {
+    "id": "svc-4",
+    "title": "Outstation & Luxury Tours",
+    "subtitle": "Intercity Comfort Redefined",
+    "description": "Explore heritage circuits, hill stations, and weekend retreats in spacious SUVs and luxury sedans with transparent per-KM or per-day pricing.",
+    "image": "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1000&q=80",
+    "highlights": [
+      "Experienced highway chauffeurs",
+      "Flexible multi-day itineraries",
+      "24/7 roadside & concierge support"
+    ],
+    "iconName": "MapPin"
+  }
+]

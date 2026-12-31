@@ -1,0 +1,44 @@
+[
+  {
+    "id": "gal-1",
+    "title": "Mercedes-Benz E-Class Obsidian",
+    "category": "Luxury Sedan",
+    "image": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1200&q=80",
+    "caption": "Executive arrival in Obsidian Black"
+  },
+  {
+    "id": "gal-2",
+    "title": "BMW 7 Series VIP",
+    "category": "VIP Cars",
+    "image": "https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1200&q=80",
+    "caption": "Flagship VIP limousine for diplomatic & C-suite travel"
+  },
+  {
+    "id": "gal-3",
+    "title": "Toyota Fortuner Legender",
+    "category": "Premium SUV",
+    "image": "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1200&q=80",
+    "caption": "Commanding presence for outstation & VIP convoys"
+  },
+  {
+    "id": "gal-4",
+    "title": "Audi A6 Bridal Edition",
+    "category": "Wedding Cars",
+    "image": "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=1200&q=80",
+    "caption": "Glacier White Audi A6 for royal wedding entries"
+  },
+  {
+    "id": "gal-5",
+    "title": "Toyota Innova Crysta",
+    "category": "SUV",
+    "image": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1200&q=80",
+    "caption": "Plush captain-seat comfort for group travel"
+  },
+  {
+    "id": "gal-6",
+    "title": "Honda City Executive",
+    "category": "Sedan",
+    "image": "https://images.unsplash.com/photo-1541899481282-d53bffe3c35d?auto=format&fit=crop&w=1200&q=80",
+    "caption": "Refined city & airport transfer sedan"
+  }
+]
